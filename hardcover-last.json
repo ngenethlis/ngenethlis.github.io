@@ -1,31 +1,17 @@
 {
   "profile": "https://hardcover.app/@ngenethlis",
-  "reading": [
-    {
-      "title": "Blood Meridian: Or the Evening Redness in the West",
-      "year": 1985,
-      "authors": [
-        "Cormac McCarthy"
-      ],
-      "rating": null,
-      "ratingStars": "",
-      "startedDate": "2026-11-25",
-      "finishedDate": null,
-      "link": "https://hardcover.app/books/blood-meridian",
-      "cover": "https://assets.hardcover.app/edition/30459828/51615725-cb20-41dd-aa08-a82c4157f11b.jpg"
-    }
-  ],
+  "reading": [],
   "lastRead": {
-    "title": "Flowers for Algernon",
-    "year": 1959,
+    "title": "Blood Meridian: Or the Evening Redness in the West",
+    "year": 1985,
     "authors": [
-      "Daniel Keyes"
+      "Cormac McCarthy"
     ],
-    "rating": 5.0,
-    "ratingStars": "★★★★★",
-    "startedDate": "2026-11-17",
-    "finishedDate": "2026-11-24",
-    "link": "https://hardcover.app/books/flowers-for-algernon",
-    "cover": "https://assets.hardcover.app/edition/116801/3d46aa36-501a-4609-a744-1500713078f9.jpg"
+    "rating": 4.5,
+    "ratingStars": "★★★★½",
+    "startedDate": "2026-11-25",
+    "finishedDate": "2026-12-22",
+    "link": "https://hardcover.app/books/blood-meridian",
+    "cover": "https://assets.hardcover.app/edition/30459828/51615725-cb20-41dd-aa08-a82c4157f11b.jpg"
   }
 }
